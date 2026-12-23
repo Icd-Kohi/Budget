@@ -123,7 +123,7 @@ export default function App() {
     document.documentElement.lang = locale;
     document.title = t(PAGE_TITLES[effectiveRoute] || PAGE_TITLES.orcamentos);
     document.querySelector('meta[name="description"]').content = t(
-      'Budget - gestor local de orçamentos para estúdios criativos.',
+      'Budget - gestor local de orçamentos para serviço.',
     );
   }, [effectiveRoute, locale]);
 

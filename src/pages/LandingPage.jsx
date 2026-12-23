@@ -145,7 +145,7 @@ export default function LandingPage({ studio, authenticated, onLogin, onOpenPane
               {t('orçamentos em PDF')}
             </button>
             <br />
-            {t('para o seu')} <em>{t('estúdio criativo.')}</em>
+            {t('para o seu')} <em>{t('serviço.')}</em>
           </p>
           <div className="calls">
             <button className="button button-primary" onClick={action}>

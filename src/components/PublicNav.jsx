@@ -39,8 +39,6 @@ export default function PublicNav({ onHome, action, label, hasContact }) {
       }}
     >
       <a className="brand" href="#/" onClick={() => window.scrollTo(0, 0)}>
-        <Mark />
-        Budget
       </a>
       <LanguageButton />
       {onHome ? (

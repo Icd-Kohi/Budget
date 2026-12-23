@@ -1,0 +1,23 @@
+{
+  "name": "local-cobalt",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Budget — local-first quote manager for creative studios, running entirely in the browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "fake-indexeddb": "^6.2.9",
+    "vite": "^6.0.7"
+  }
+}

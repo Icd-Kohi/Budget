@@ -170,7 +170,7 @@ export default function LandingPage({ studio, authenticated, onLogin, onOpenPane
           </a>
         )}
       <a className="support-link" href="https://buymeacoffee.com/kohee" target="_blank" rel="noopener noreferrer">
-      <img src="/buymeacoffee.svg" width="20" height="20" alt="" />
+      <img src="./buymeacoffee.svg" width="20" height="20" alt="" />
       {t('Apoie o projeto')}
       </a>
         <button onClick={() => window.scrollTo(0, 0)}>

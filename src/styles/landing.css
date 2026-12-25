@@ -335,9 +335,15 @@
 }
 #contato .support-link {
   display: inline-flex;
+  text-decoration: underline dotted 2px;
   align-items: center;
   gap: 5px;
   font-size: 11px;
+}
+#contato .support-link:hover{
+  color:white;
+  font-size: 12px;
+  text-decoration: underline dotted 2px;
 }
 .login-main {
   width: min(88%, 410px);

@@ -333,6 +333,9 @@
   color: var(--dim);
   overflow-wrap: anywhere;
 }
+#contato .support-link {
+  font-size: 11px;
+}
 .login-main {
   width: min(88%, 410px);
   margin: clamp(32px, 9vh, 140px) auto;

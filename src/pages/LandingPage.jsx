@@ -169,6 +169,9 @@ export default function LandingPage({ studio, authenticated, onLogin, onOpenPane
             <Arrow angle={-45} />
           </a>
         )}
+      <a className="support-link" href="https://buymeacoffee.com/kohee" target="_blank" rel="noopener noreferrer">
+      {t('Apoie o projeto')}
+      </a>
         <button onClick={() => window.scrollTo(0, 0)}>
           {t('Topo')} <Arrow angle={-90} />
         </button>

@@ -334,6 +334,9 @@
   overflow-wrap: anywhere;
 }
 #contato .support-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 11px;
 }
 .login-main {
